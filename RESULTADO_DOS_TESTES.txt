@@ -1,0 +1,31 @@
+SMARTDATA — RESULTADO DOS TESTES
+Python 3.12.16 | Streamlit 1.68.0 | Pandas 2.2.3
+Comando: python -m unittest discover -s tests -v
+
+test_cpf_formatado (test_funcoes.TestFuncoes.test_cpf_formatado) ... ok
+test_cpf_invalido (test_funcoes.TestFuncoes.test_cpf_invalido) ... ok
+test_cpf_numerico (test_funcoes.TestFuncoes.test_cpf_numerico) ... ok
+test_cpf_zero_esquerda (test_funcoes.TestFuncoes.test_cpf_zero_esquerda) ... ok
+test_dominio (test_funcoes.TestFuncoes.test_dominio) ... ok
+test_dominio_invalido (test_funcoes.TestFuncoes.test_dominio_invalido) ... ok
+test_frequencias (test_funcoes.TestFuncoes.test_frequencias) ... ok
+test_lista_vazia (test_funcoes.TestFuncoes.test_lista_vazia) ... ok
+test_receita (test_funcoes.TestFuncoes.test_receita) ... ok
+test_receita_invalida (test_funcoes.TestFuncoes.test_receita_invalida) ... ok
+test_receita_limites (test_funcoes.TestFuncoes.test_receita_limites) ... ok
+test_base (test_importacao.TestImportacao.test_base) ... ok
+test_csv_invalido (test_importacao.TestImportacao.test_csv_invalido) ... ok
+test_saida_e_reimportacao (test_importacao.TestImportacao.test_saida_e_reimportacao) ... ok
+test_laboratorio (test_interface.TestInterface.test_laboratorio) ... 2026-12-18 10:50:22.203 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_painel (test_interface.TestInterface.test_painel) ... 2026-12-18 10:50:23.234 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_sobre (test_interface.TestInterface.test_sobre) ... 2026-12-18 10:50:23.473 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.490s
+
+OK
+
+Observação: os testes AppTest validam componentes e interações; a inspeção visual no navegador não foi concluída neste ambiente. O atalho Windows não foi executado em Windows.
