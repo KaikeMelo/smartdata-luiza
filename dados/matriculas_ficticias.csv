@@ -1,0 +1,37 @@
+﻿cpf;email;curso;unidade;quantidade;preco_unitario;desconto
+00000000001;aluno01@example.com;Informática;Recife (fictícia);5;220;15
+00000000002;aluno02@example.net;Informática;Recife (fictícia);3;220;0
+00000000003;aluno03@example.org;Informática;Recife (fictícia);3;220;20
+00000000004;aluno04@example.net;Informática;Jaboatão (fictícia);4;220;0
+00000000005;aluno05@example.com;Desenvolvimento de Sistemas;Jaboatão (fictícia);3;260;10
+00000000006;aluno06@example.com;Radiologia;Recife (fictícia);1;300;20
+00000000007;aluno07@example.net;Desenvolvimento de Sistemas;Jaboatão (fictícia);1;260;10
+00000000008;aluno08@example.org;Desenvolvimento de Sistemas;Olinda (fictícia);2;260;15
+00000000009;aluno09@example.net;Administração;Jaboatão (fictícia);2;195;10
+00000000010;aluno10@example.net;Administração;Jaboatão (fictícia);2;195;15
+00000000011;aluno11@example.org;Enfermagem;Jaboatão (fictícia);1;350;15
+00000000012;aluno12@example.net;Administração;Olinda (fictícia);5;195;15
+00000000013;aluno13@example.net;Radiologia;Recife (fictícia);3;300;20
+00000000014;aluno14@example.org;Administração;Jaboatão (fictícia);1;195;10
+00000000015;aluno15@example.net;Desenvolvimento de Sistemas;Jaboatão (fictícia);5;260;20
+00000000016;aluno16@example.net;Radiologia;Jaboatão (fictícia);4;300;0
+00000000017;aluno17@example.org;Enfermagem;Olinda (fictícia);1;350;15
+00000000018;aluno18@example.com;Radiologia;Recife (fictícia);5;300;5
+00000000019;aluno19@example.com;Radiologia;Recife (fictícia);4;300;5
+00000000020;aluno20@example.com;Informática;Jaboatão (fictícia);4;220;10
+00000000021;aluno21@example.org;Informática;Olinda (fictícia);2;220;15
+00000000022;aluno22@example.com;Enfermagem;Jaboatão (fictícia);2;350;5
+00000000023;aluno23@example.com;Enfermagem;Recife (fictícia);4;350;0
+00000000024;aluno24@example.net;Informática;Olinda (fictícia);1;220;0
+00000000025;aluno25@example.net;Radiologia;Jaboatão (fictícia);2;300;20
+00000000026;aluno26@example.net;Administração;Jaboatão (fictícia);4;195;15
+00000000027;aluno27@example.net;Enfermagem;Jaboatão (fictícia);3;350;0
+00000000028;aluno28@example.org;Desenvolvimento de Sistemas;Recife (fictícia);1;260;5
+00000000029;aluno29@example.org;Desenvolvimento de Sistemas;Jaboatão (fictícia);1;260;10
+00000000030;aluno30@example.com;Enfermagem;Jaboatão (fictícia);5;350;15
+00000000031;aluno31@example.com;Administração;Recife (fictícia);1;195;5
+00000000032;aluno32@example.net;Administração;Recife (fictícia);2;195;20
+00000000033;aluno33@example.org;Administração;Recife (fictícia);2;195;0
+00000000034;aluno34@example.com;Administração;Jaboatão (fictícia);4;195;20
+00000000035;aluno35@example.org;Informática;Olinda (fictícia);1;220;20
+00000000036;aluno36@example.com;Informática;Recife (fictícia);4;220;20
